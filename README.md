@@ -1,8 +1,13 @@
 ## Hi :) 👋
 
-I'm a software engineer who loves to code with Python & Elixir. Areas of work include Django, ETL/ELT, data warehousing, AWS, terraform, and more.
+I'm a software engineer who loves to code with Python & Elixir. These days I love coding with AI. I'm the creator of the [Margin Markdown Editor](https://github.com/rengler33/margin), which makes keeping track of markdown editing history a breeze.
 
 ## Projects
+
+### [Margin Markdown Editor](https://github.com/rengler33/margin)
+
+A markdown editor that tracks the history of changes to your markdown files in your projects. Make your updates, or let AI do it, and be able to step through the changes in review.
+
 
 ### [Game of Tafl](https://github.com/rengler33/tafl) (WIP)
 
